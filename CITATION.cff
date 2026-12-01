@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "Please cite this software using the metadata in this file."
-title: "Healthy human B-cell repertoire reference frequencies for vaccine-induced immune thrombocytopenia and thrombosis–associated antibody sequence features"
+title: "Healthy human B-cell repertoires reveal recurrent somatic acquisition of a VITT-associated antibody substitution"
 type: software
 authors:
   - family-names: "Prabakaran"
@@ -12,8 +12,8 @@ authors:
     orcid: "https://orcid.org/0000-0002-4049-4813"
     email: "prabakaran.ponraj@gmail.com"
     affiliation: "PMJ Technology Solutions LLC, Frederick, Maryland, USA"
-version: "1.1.1"
-date-released: 2026-11-07
+version: "2.0.0"
+date-released: 2026-12-01
 doi: "10.5281/zenodo.23087012"
 repository-code: "https://github.com/praba-ponraj/pf4-vitt-repertoire"
 license: MIT
@@ -27,6 +27,8 @@ keywords:
   - Observed Antibody Space
 abstract: >-
   Reproducibility repository containing analysis code, provenance information,
-  reported outputs, and clearly separated exploratory analyses supporting the
-  study of VITT-associated antibody sequence features in healthy human B-cell
-  repertoires. Raw OAS sequence data are not redistributed.
+  derived outputs, figures, and supplementary tables supporting analyses of
+  recurrent somatic acquisition of the VITT-associated IGLV3-21 K31E
+  substitution in healthy human B-cell repertoires. The repository includes
+  B-cell compartment, somatic hypermutation, codon, CDR-L3 sensitivity, and
+  matched heavy-chain analyses. Raw OAS sequence data are not redistributed.

@@ -1,0 +1,8 @@
+feature	MH_OR_95CI	MH_p	estimable
+IGHJ3	0.77 (0.34–1.71)	0.515	yes
+VITT_IGHV	1.77 (0.97–3.21)	0.059	yes
+ACIDIC_HCDR3	0.84 (0.43–1.64)	0.607	yes
+VITT_IGHV+IGHJ3	0.57 (0.08–4.19)	0.580	yes
+VITT_IGHV+ACIDIC_HCDR3	1.03 (0.32–3.34)	0.959	yes
+IGHJ3+ACIDIC_HCDR3	—	—	no events
+ALL_THREE	—	—	no events
