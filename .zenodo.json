@@ -1,0 +1,27 @@
+{
+  "title": "Healthy human B-cell repertoires reveal recurrent somatic acquisition of a VITT-associated antibody substitution",
+  "upload_type": "software",
+  "description": "Reproducibility release supporting analysis of VITT-associated antibody sequence features in healthy human B-cell repertoires. Raw OAS sequence files are not included. Derived aggregate and annotation-level outputs are provided. Source datasets and accessions are documented in the repository manifests.",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Prabakaran, Joel D.",
+      "orcid": "0009-0005-2691-6636",
+      "affiliation": "Department of Biological Sciences, University of Maryland Baltimore County, Baltimore, Maryland, USA"
+    },
+    {
+      "name": "Ponraj, Prabakaran",
+      "orcid": "0000-0002-4049-4813",
+      "affiliation": "PMJ Technology Solutions LLC, Frederick, Maryland, USA"
+    }
+  ],
+  "keywords": [
+    "VITT",
+    "vaccine-induced immune thrombocytopenia and thrombosis",
+    "B-cell receptor repertoire",
+    "antibody repertoire",
+    "IGLV3-21",
+    "K31E",
+    "Observed Antibody Space"
+  ]
+}
