@@ -2,6 +2,8 @@
 
 **Authors:** Joel D. Prabakaran and Prabakaran Ponraj
 
+**Archived release (v2.0.0): Zenodo DOI: 10.5281/zenodo.24729224**
+
 ## Repository purpose
 
 This repository contains analysis code, data provenance, derived outputs, figures, and supplementary tables supporting analyses of antibody sequence features associated with vaccine-induced immune thrombocytopenia and thrombosis (VITT) in healthy human B-cell repertoires.
