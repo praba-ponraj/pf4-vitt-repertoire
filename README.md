@@ -1,4 +1,4 @@
-# Healthy human B-cell repertoires reveal recurrent somatic acquisition of a VITT-associated antibody substitution
+# Healthy paired B-cell repertoires reveal somatic acquisition and background frequencies of VITT-associated antibody features
 
 **Authors:** Joel D. Prabakaran and Prabakaran Ponraj
 
