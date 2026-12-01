@@ -207,6 +207,30 @@ The existing `data/derived/paired_iglv321_results.tsv` contains 91 per-data-unit
 - **Table S7:** Phad allele/compartment K31E, DDS, CDR-L3 diversity, and mutation-burden summary.
 - **Table S8:** record-level, CDR-L3 cluster-robust, and CDR-L3-collapsed logistic-model estimates underlying the dependence-sensitivity analysis.
 
+## Manuscript traceability
+
+Every number in the manuscript maps to one script and one output file.
+
+| Manuscript location | Claim | Script | Output file |
+|---|---|---|---|
+| Figure 1 | K31E by compartment and IGLV3-21 allele | `analyze_jaffe_k31e_compartments.py`, `analyze_phad_k31e_compartments.py` | `Jaffe_K31E_allele_compartment.tsv`, `Phad_K31E_allele_compartment_mutation.tsv` |
+| Figure 2A | Nucleotide SHM by K31E status | `analyze_k31e_nt_shm.py` | `K31E_nt_SHM_record_level.tsv` |
+| Figure 2B | Odds ratios at three levels of inference | `analyze_k31e_clonality_sensitivity.py` | `K31E_CDRL3_sensitivity_models.tsv` |
+| Table 1 | Dataset composition | `oas_manifest.py` | `paired_oas_manifest.tsv`, `bulk_oas_manifest.tsv` |
+| Table 2 | Heavy-chain features and matched background | `analyze_K31E_DDS_heavy_chain_final.py`, `mh_confint.py` | `K31E_DDS_heavy_chain_stats.tsv`, `K31E_DDS_MH_confint.tsv` |
+| Table 2 footnote | Provenance of the 52 cases | `analyze_K31E_DDS_heavy_chain_final.py` | `K31E_DDS_provenance.tsv` |
+| Table S1 | K31E by nucleotide SHM bin | `analyze_k31e_nt_shm.py` | `K31E_nt_SHM_bins.tsv` |
+| Table S2 | DDS(D) proxy heavy-chain analysis | `analyze_paired_iglv321.py` | `paired_iglv321_results.tsv`, `TOTAL` row |
+| Table S3 | Annotations for the 52 K31E+DDS receptors | `analyze_K31E_DDS_heavy_chain_final.py` | `K31E_DDS_52_receptors_public.tsv` |
+| Table S4 | Donor-by-compartment 2x2 tables | `analyze_K31E_DDS_heavy_chain_final.py` | `K31E_DDS_stratum_tables.tsv` |
+| Table S5 | Germline K31 codon and context by allele | `analyze_iglv321_k31_codon_final.py` | `IGLV321_K31_codon_final.tsv` |
+| Table S6 | Phad Donor-2 *01 memory versus plasma | `analyze_K31E_DDS_heavy_chain_final.py` | `Phad_D2_IGLV321_01_K31E.tsv` |
+| Table S7 | Phad allele and compartment summary | `analyze_phad_k31e_compartments.py` | `Phad_K31E_allele_compartment_mutation.tsv` |
+| Table S8 | Dependence-sensitivity model estimates | `analyze_k31e_clonality_sensitivity.py` | `K31E_CDRL3_sensitivity_models.tsv` |
+| QC | Subject and compartment totals | `analyze_subject_btype_k31e.py` | `subject_btype_k31e.tsv` |
+
+Provenance chain: OAS source and accession → manifest → analysis script → derived output → manuscript display. The v1.1.1 traceability rows for the bulk and paired analyses are retained above under the v1.1.1 benchmarks.
+
 ## Expected reproducibility results
 
 ### v1.1.1 retained reproducibility benchmarks
