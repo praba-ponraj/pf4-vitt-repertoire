@@ -2,7 +2,9 @@
 
 **Authors:** Joel D. Prabakaran and Prabakaran Ponraj
 
-**Archived release (v2.0.0): Zenodo DOI: 10.5281/zenodo.24729224**
+**Zenodo concept DOI: [10.5281/zenodo.23087012](https://doi.org/10.5281/zenodo.23087012)**
+
+**Latest frozen release: v2.0.1, DOI: 10.5281/zenodo.24730711**
 
 ## Repository purpose
 
@@ -16,11 +18,15 @@ Raw OAS sequence files are not redistributed. Reproducibility is supported throu
 
 ## Version history
 
+### v2.0.1
+
+Corrects `SHA256SUMS`, which incorrectly included an untracked compiled Python cache file that was not part of the repository archive. No scientific analyses, derived results, figures, tables, or analysis scripts were changed.
+
 ### v2.0.0
 
 Expanded analysis of the VITT-associated IGLV3-21 K31E substitution and the combined K31E+DDS light-chain state.
 
-Major additions include B-cell compartment analysis; nucleotide-level SHM analysis; sensitivity analysis accounting for repeated identical CDR-L3 amino-acid sequences; IGLV3-21 allele-specific analysis; nucleotide mapping of the K31 codon across IGLV3-21*01, *02, *03, and *04; direct analysis of 52 healthy paired receptors carrying K31E+DDS; donor- and compartment-matched heavy-chain analysis; Mantel-Haenszel stratified effect estimates; and manuscript Figures 1-2, Tables 1-2, and Supplementary Tables S1-S7.
+Major additions include B-cell compartment analysis; nucleotide-level SHM analysis; sensitivity analysis accounting for repeated identical CDR-L3 amino-acid sequences; IGLV3-21 allele-specific analysis; nucleotide mapping of the K31 codon across IGLV3-21*01, *02, *03, and *04; direct analysis of 52 healthy paired receptors carrying K31E+DDS; donor- and compartment-matched heavy-chain analysis; Mantel-Haenszel stratified effect estimates; and manuscript Figures 1-2, Tables 1-2, and Supplementary Tables S1-S8.
 
 ### v1.1.1
 
@@ -474,7 +480,7 @@ GitHub repository: https://github.com/praba-ponraj/pf4-vitt-repertoire
 
 Zenodo concept DOI: 10.5281/zenodo.23087012
 
-The version-specific DOI for v2.0.0 will be added after the GitHub v2.0.0 release is archived as a new Zenodo version.
+Version-specific DOI for v2.0.1: 10.5281/zenodo.24730711. The DOI for each release is shown on its Zenodo record.
 
 See CITATION.cff for citation metadata.
 

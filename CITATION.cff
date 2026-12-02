@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "Please cite this software using the metadata in this file."
-title: "Healthy human B-cell repertoires reveal recurrent somatic acquisition of a VITT-associated antibody substitution"
+title: "Healthy paired B-cell repertoires reveal somatic acquisition and background frequencies of VITT-associated antibody features"
 type: software
 authors:
   - family-names: "Prabakaran"
