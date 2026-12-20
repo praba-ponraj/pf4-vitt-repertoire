@@ -1,0 +1,43 @@
+analysis	dataset	allele	compartment	term	model	OR	CI_low	CI_high	P	n_obs	n_positive	n_negative	mean_SHM_positive	mean_SHM_negative	mean_difference
+original_codon_included	Phad_D1	02		SHM_per_1pct	record	1.071382298747338	1.0149068710384688	1.131000353652766	0.012577638479724684	2189					
+original_codon_included	Phad_D1	02		plasma_vs_memory	record	1.6408168041657252	1.0942212861605192	2.4604527611407425	0.01659514353467483	2189					
+original_codon_included	Phad_D1	02		SHM_per_1pct	cdr3_clustered	1.071382298747338	1.0043373734218348	1.142902833694524	0.03650733891903977	2189					
+original_codon_included	Phad_D1	02		plasma_vs_memory	cdr3_clustered	1.6408168041657252	0.823521893947623	3.269226725627111	0.15915477141692425	2189					
+original_codon_included	Phad_D1	02		SHM_per_1pct	cdr3_collapsed	1.0284049383271796	0.9609950742797612	1.100543327933688	0.41808699833507734	1427					
+original_codon_included	Phad_D1	02		plasma_vs_memory	cdr3_collapsed	1.2606986864261036	0.7533141606124932	2.109825171299381	0.37790182182826537	1427					
+original_codon_included	Phad_D2	04		SHM_per_1pct	record	1.1715891923328638	1.1112588482984316	1.2351948762369283	4.333643838519024e-09	1964					
+original_codon_included	Phad_D2	04		plasma_vs_memory	record	1.8929498714079716	1.2011082065661305	2.983294257815205	0.005968647762369885	1964					
+original_codon_included	Phad_D2	04		SHM_per_1pct	cdr3_clustered	1.1715891923328638	1.105222645895116	1.2419409253775209	1.0231049391657447e-07	1964					
+original_codon_included	Phad_D2	04		plasma_vs_memory	cdr3_clustered	1.8929498714079716	0.9745821689598531	3.6767132929261144	0.059571275337088204	1964					
+original_codon_included	Phad_D2	04		SHM_per_1pct	cdr3_collapsed	1.1122785508062065	1.043312147943953	1.185803862268472	0.0011210366862678255	1272					
+original_codon_included	Phad_D2	04		plasma_vs_memory	cdr3_collapsed	1.6471436512148014	0.9624396664083483	2.818963413947767	0.06871046882820851	1272					
+matched_codon_included	Phad_D1	02		plasma_vs_memory	record	1.6794	1.1096	2.5419	0.0142192	2065					
+matched_codon_included	Phad_D1	02		plasma_vs_memory	cdr3_clustered	1.6794	0.8367	3.3709	0.144709	2065					
+matched_codon_included	Phad_D1	02		SHM_per_1pct	cdr3_clustered	1.0888	1.0176	1.1651	0.0137137	2065					
+matched_codon_included	Phad_D1	02		plasma_vs_memory	cdr3_collapsed	1.2640	0.7479	2.1362	0.38164	1344					
+matched_codon_included	Phad_D1	02		SHM_per_1pct	cdr3_collapsed	1.0433	0.9718	1.1200	0.241901	1344					
+matched_codon_included	Phad_D2	04		plasma_vs_memory	record	2.1130	1.3388	3.3350	0.00131412	1859					
+matched_codon_included	Phad_D2	04		plasma_vs_memory	cdr3_clustered	2.1130	1.0966	4.0715	0.0253815	1859					
+matched_codon_included	Phad_D2	04		SHM_per_1pct	cdr3_clustered	1.2077	1.1358	1.2841	1.6715e-09	1859					
+matched_codon_included	Phad_D2	04		plasma_vs_memory	cdr3_collapsed	1.7693	1.0309	3.0368	0.0384317	1204					
+matched_codon_included	Phad_D2	04		SHM_per_1pct	cdr3_collapsed	1.1392	1.0669	1.2164	9.86857e-05	1204					
+matched_codon_excluded	Phad_D1	02		plasma_vs_memory	record	1.7410	1.1501	2.6356	0.00876521	2065					
+matched_codon_excluded	Phad_D1	02		plasma_vs_memory	cdr3_clustered	1.7410	0.8605	3.5228	0.123068	2065					
+matched_codon_excluded	Phad_D1	02		SHM_per_1pct	cdr3_clustered	1.0606	0.9843	1.1429	0.122254	2065					
+matched_codon_excluded	Phad_D1	02		plasma_vs_memory	cdr3_collapsed	1.3086	0.7741	2.2120	0.315355	1344					
+matched_codon_excluded	Phad_D1	02		SHM_per_1pct	cdr3_collapsed	1.0167	0.9445	1.0944	0.658866	1344					
+matched_codon_excluded	Phad_D2	04		plasma_vs_memory	record	2.2228	1.4105	3.5029	0.000577167	1859					
+matched_codon_excluded	Phad_D2	04		plasma_vs_memory	cdr3_clustered	2.2228	1.1582	4.2658	0.0163204	1859					
+matched_codon_excluded	Phad_D2	04		SHM_per_1pct	cdr3_clustered	1.1829	1.1130	1.2571	6.28263e-08	1859					
+matched_codon_excluded	Phad_D2	04		plasma_vs_memory	cdr3_collapsed	1.8425	1.0749	3.1584	0.0262403	1204					
+matched_codon_excluded	Phad_D2	04		SHM_per_1pct	cdr3_collapsed	1.1151	1.0429	1.1922	0.00142031	1204					
+matched_codon_included	Jaffe_D3	02	Memory	SHM_positive_vs_negative	mann_whitney				0.201285	429	13	416	5.8037	4.8920	0.9117
+matched_codon_excluded	Jaffe_D3	02	Memory	SHM_positive_vs_negative	mann_whitney				0.339997	429	13	416	5.4852	4.8379	0.6473
+matched_codon_included	Phad_D1	02	Memory	SHM_positive_vs_negative	mann_whitney				0.0172042	1514	62	1452	5.3053	4.4430	0.8623
+matched_codon_excluded	Phad_D1	02	Memory	SHM_positive_vs_negative	mann_whitney				0.108716	1514	62	1452	4.9642	4.3852	0.5790
+matched_codon_included	Phad_D1	02	Plasma	SHM_positive_vs_negative	mann_whitney				0.0219101	551	41	510	6.9030	5.8174	1.0857
+matched_codon_excluded	Phad_D1	02	Plasma	SHM_positive_vs_negative	mann_whitney				0.12261	551	41	510	6.4263	5.7344	0.6919
+matched_codon_included	Phad_D2	04	Memory	SHM_positive_vs_negative	mann_whitney				2.18166e-10	1620	76	1544	7.2410	4.6094	2.6316
+matched_codon_excluded	Phad_D2	04	Memory	SHM_positive_vs_negative	mann_whitney				1.01008e-08	1620	76	1544	6.8456	4.5548	2.2907
+matched_codon_included	Phad_D2	04	Plasma	SHM_positive_vs_negative	mann_whitney				0.00153481	239	33	206	8.5755	7.0831	1.4925
+matched_codon_excluded	Phad_D2	04	Plasma	SHM_positive_vs_negative	mann_whitney				0.00495448	239	33	206	8.2006	6.9882	1.2125

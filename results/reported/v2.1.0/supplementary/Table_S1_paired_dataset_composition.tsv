@@ -1,0 +1,12 @@
+study	subject	BType	total_pairs	IGLV3_21	anchor_fail	K31E	K31E_pct_IGLV321	distinct_K31E_CDRL3	direct_DDS	DDS_K31E	K31E_pct_direct_DDS
+Eccles et al., 2020	Healthy-1	RV+B-Cells	771	12	0	0	0.0000	0	7	0	0.0000
+Jaffe et al., 2022	Donor-3	Memory-B-Cells	44097	652	0	16	2.4540	16	240	7	2.9167
+Jaffe et al., 2022	Donor-3	Naive-B-Cells	161327	5740	0	2	0.0348	2	3266	0	0.0000
+Jaffe et al., 2022	Donor-3	Plasmablast	1732	72	0	4	5.5556	4	22	1	4.5455
+Jaffe et al., 2022	Donor-3	Unsorted-B-Cells	143053	4593	0	11	0.2395	11	2556	3	0.1174
+James et al, 2020	390c	Unsorted-B-Cells	1012	18	0	0	0.0000	0	4	0	0.0000
+James et al, 2020	417c	Unsorted-B-Cells	11091	776	0	4	0.5155	1	206	0	0.0000
+Phad et al., 2022	Donor-1	Memory-B-Cells	53229	1591	0	65	4.0855	52	821	27	3.2887
+Phad et al., 2022	Donor-1	Plasma-B-Cells	21564	625	0	44	7.0400	24	280	13	4.6429
+Phad et al., 2022	Donor-2	Memory-B-Cells	110213	1996	0	94	4.7094	77	19	1	5.2632
+Phad et al., 2022	Donor-2	Plasma-B-Cells	20050	389	0	38	9.7686	24	3	0	0.0000

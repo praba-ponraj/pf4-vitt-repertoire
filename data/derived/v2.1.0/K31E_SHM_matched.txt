@@ -1,0 +1,33 @@
+QC: {'original': 7891, 'pass': 7638, 'mapping_fail': 250, 'uncallable': 3}
+
+MATCHED COHORT
+K31E                     0   1
+dataset  compartment          
+Jaffe_D3 Memory        416  13
+         Naive        3285   0
+Phad_D1  Memory       1452  62
+         Plasma        510  41
+Phad_D2  Memory       1544  76
+         Plasma        206  33
+
+MATCHED SHM COMPARISONS
+
+ Jaffe_D3 Memory
+SHM_percent: n+=13 n-=416 mean+=5.8037 mean-=4.8920 diff=0.9117 P=0.201285
+SHM_percent_excluded: n+=13 n-=416 mean+=5.4852 mean-=4.8379 diff=0.6473 P=0.339997
+
+ Phad_D1 Memory
+SHM_percent: n+=62 n-=1452 mean+=5.3053 mean-=4.4430 diff=0.8623 P=0.0172042
+SHM_percent_excluded: n+=62 n-=1452 mean+=4.9642 mean-=4.3852 diff=0.5790 P=0.108716
+
+ Phad_D1 Plasma
+SHM_percent: n+=41 n-=510 mean+=6.9030 mean-=5.8174 diff=1.0857 P=0.0219101
+SHM_percent_excluded: n+=41 n-=510 mean+=6.4263 mean-=5.7344 diff=0.6919 P=0.12261
+
+ Phad_D2 Memory
+SHM_percent: n+=76 n-=1544 mean+=7.2410 mean-=4.6094 diff=2.6316 P=2.18166e-10
+SHM_percent_excluded: n+=76 n-=1544 mean+=6.8456 mean-=4.5548 diff=2.2907 P=1.01008e-08
+
+ Phad_D2 Plasma
+SHM_percent: n+=33 n-=206 mean+=8.5755 mean-=7.0831 diff=1.4925 P=0.00153481
+SHM_percent_excluded: n+=33 n-=206 mean+=8.2006 mean-=6.9882 diff=1.2125 P=0.00495448

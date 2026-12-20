@@ -1,10 +1,84 @@
-# Healthy paired B-cell repertoires reveal somatic acquisition and background frequencies of VITT-associated antibody features
+# Healthy human B-cell repertoires reveal somatic acquisition and background frequencies of VITT-associated antibody features
 
 **Authors:** Joel D. Prabakaran and Prabakaran Ponraj
 
 **Zenodo concept DOI: [10.5281/zenodo.23087012](https://doi.org/10.5281/zenodo.23087012)**
 
-**Latest frozen release: v2.0.1, DOI: 10.5281/zenodo.24730711**
+**Current release: v2.1.0**
+
+**Previous archived release: v2.0.1, DOI: 10.5281/zenodo.24730711**
+
+## Version 2.1.0: Thrombosis Research manuscript
+
+Version 2.1.0 adds a matched sensitivity analysis addressing
+potential mathematical coupling between K31E status and
+V-region nucleotide somatic hypermutation (SHM).
+
+### Matched SHM sensitivity analysis
+
+Of 7,891 original receptors, 7,638 (96.8%) passed the
+codon-mapping and concordance criteria, including 225
+K31E-positive receptors.
+
+Exclusions:
+- Unsuccessful germline codon mapping: 250
+- Uncallable query codons: 3
+- Amino-acid/nucleotide K31E discordance: 0
+
+SHM was calculated with and without the K31 codon in
+the same matched receptors, retaining the original
+amino-acid-based K31E classification.
+
+Excluding the K31 codon attenuated SHM differences
+across all five antigen-experienced strata.
+Significant differences persisted in Phad Donor-2
+memory and plasma cells. The SHM association also
+persisted in the CDR-L3 cluster-robust and collapsed
+models in Donor-2, but not in Donor-1.
+
+The matched cohort includes the Jaffe Donor-3
+IGLV3-21*02 naive compartment.
+
+### New repository contents
+
+- `scripts/v2.1.0/`: matched analysis and assembly scripts.
+- `data/derived/v2.1.0/`: audit, matched outputs and logs.
+- `results/reported/v2.1.0/supplementary/`: seven final tables.
+- `results/reported/v2.1.0/figures/`: retained figures.
+
+### Current supplementary table mapping
+
+| Table | Contents |
+|---|---|
+| S1 | Paired dataset composition |
+| S2 | DDS(D) proxy heavy-chain sensitivity analysis |
+| S3 | K31E frequencies by allele and compartment |
+| S4 | Original and matched SHM sensitivity analyses |
+| S5 | Germline K31 codon and nucleotide mapping |
+| S6 | Donor-by-compartment heavy-chain contingency tables |
+| S7 | Annotations for the 52 direct K31E+DDS receptors |
+
+Table S4 contains 42 data rows: 12 original regression
+estimates, 20 matched regression estimates and 10
+matched Mann-Whitney comparisons.
+
+Figures 1 and 2 retain the original analyses.
+Figure 2 uses codon-inclusive SHM.
+
+Earlier outputs and supplementary table numbering
+are retained for historical reproducibility.
+The v2.0.0 supplementary table mapping below does
+not apply to the Thrombosis Research manuscript.
+
+### Reassemble Supplementary Table S4
+
+From the repository root:
+
+    python3 scripts/v2.1.0/assemble_table_s4.py
+
+This reconstructs Table S4 from the archived original
+regression results and matched analysis logs.
+
 
 ## Repository purpose
 
@@ -17,6 +91,10 @@ The primary paired analysis uses 568,139 heavy-light B-cell receptor pairs from 
 Raw OAS sequence files are not redistributed. Reproducibility is supported through OAS manifests, analysis scripts, derived outputs, and manuscript-facing tables and figures.
 
 ## Version history
+
+### v2.1.0
+
+Adds matched codon-inclusive and codon-excluded SHM sensitivity analyses and updated supplementary tables.
 
 ### v2.0.1
 

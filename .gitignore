@@ -23,3 +23,6 @@ __pycache__/
 *.tmp
 *.temp
 .cache/
+
+# Local reproduction workspace
+/reproduction/

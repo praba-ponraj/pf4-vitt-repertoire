@@ -1,0 +1,55 @@
+====================================================================================================
+K31E CLONALITY SENSITIVITY ANALYSIS
+====================================================================================================
+
+####################################################################################################
+Phad_D1
+####################################################################################################
+Records: 2065 | distinct CDR-L3: 1280
+
+1. RECORD-LEVEL MODEL
+Plasma OR=1.7410 (95% CI 1.1501-2.6356), p=0.00876521
+
+2. CDR-L3 CLUSTER-ROBUST MODEL
+Plasma OR=1.7410 (95% CI 0.8605-3.5228), p=0.123068
+SHM OR per +1%=1.0606 (95% CI 0.9843-1.1429), p=0.122254
+
+3. ONE RECORD PER CDR-L3 PER COMPARTMENT
+Memory: K31E-positive CDR-L3 51/1012 = 5.040%
+Plasma: K31E-positive CDR-L3 22/332 = 6.627%
+Plasma OR=1.3086 (95% CI 0.7741-2.2120), p=0.315355
+SHM OR per +1%=1.0167 (95% CI 0.9445-1.0944), p=0.658866
+
+4. CDR-L3 RECURRENCE
+Memory: K31E records=62, distinct K31E CDR-L3=51, records/distinct=1.216
+Memory: K31E- records=1452, distinct K31E- CDR-L3=966, records/distinct=1.503
+Plasma: K31E records=41, distinct K31E CDR-L3=22, records/distinct=1.864
+Plasma: K31E- records=510, distinct K31E- CDR-L3=310, records/distinct=1.645
+
+####################################################################################################
+Phad_D2
+####################################################################################################
+Records: 1859 | distinct CDR-L3: 1157
+
+1. RECORD-LEVEL MODEL
+Plasma OR=2.2228 (95% CI 1.4105-3.5029), p=0.000577167
+
+2. CDR-L3 CLUSTER-ROBUST MODEL
+Plasma OR=2.2228 (95% CI 1.1582-4.2658), p=0.0163204
+SHM OR per +1%=1.1829 (95% CI 1.1130-1.2571), p=6.28263e-08
+
+3. ONE RECORD PER CDR-L3 PER COMPARTMENT
+Memory: K31E-positive CDR-L3 61/1032 = 5.911%
+Plasma: K31E-positive CDR-L3 21/172 = 12.209%
+Plasma OR=1.8425 (95% CI 1.0749-3.1584), p=0.0262403
+SHM OR per +1%=1.1151 (95% CI 1.0429-1.1922), p=0.00142031
+
+4. CDR-L3 RECURRENCE
+Memory: K31E records=76, distinct K31E CDR-L3=61, records/distinct=1.246
+Memory: K31E- records=1544, distinct K31E- CDR-L3=981, records/distinct=1.574
+Plasma: K31E records=33, distinct K31E CDR-L3=21, records/distinct=1.571
+Plasma: K31E- records=206, distinct K31E- CDR-L3=151, records/distinct=1.364
+
+WROTE:
+  Phad_D1_CDRL3_collapsed.tsv
+  Phad_D2_CDRL3_collapsed.tsv
