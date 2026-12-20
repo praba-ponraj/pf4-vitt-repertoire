@@ -4,11 +4,11 @@
 
 **Zenodo concept DOI: [10.5281/zenodo.23087012](https://doi.org/10.5281/zenodo.23087012)**
 
-**Current release: v2.1.0**
+**Current release: v2.1.0 — DOI: 10.5281/zenodo.25438293**
 
 **Previous archived release: v2.0.1, DOI: 10.5281/zenodo.24730711**
 
-## Version 2.1.0: Thrombosis Research manuscript
+## Version 2.1.0: Reproducibility release
 
 Version 2.1.0 adds a matched sensitivity analysis addressing
 potential mathematical coupling between K31E status and
@@ -68,7 +68,7 @@ Figure 2 uses codon-inclusive SHM.
 Earlier outputs and supplementary table numbering
 are retained for historical reproducibility.
 The v2.0.0 supplementary table mapping below does
-not apply to the Thrombosis Research manuscript.
+not apply to the revised manuscript.
 
 ### Reassemble Supplementary Table S4
 

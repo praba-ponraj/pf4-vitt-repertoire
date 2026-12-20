@@ -1,7 +1,7 @@
 {
   "title": "Healthy human B-cell repertoires reveal somatic acquisition and background frequencies of VITT-associated antibody features",
   "upload_type": "software",
-  "description": "Reproducibility release supporting analysis of VITT-associated antibody sequence features in healthy human B-cell repertoires. Raw OAS sequence files are not included. Derived aggregate and annotation-level outputs are provided. Source datasets and accessions are documented in the repository manifests. Version 2.1.0 adds matched sensitivity analyses of somatic hypermutation with and without the K31 codon and the updated supplementary tables supporting the Thrombosis Research manuscript.",
+  "description": "Reproducibility release supporting analysis of VITT-associated antibody sequence features in healthy human B-cell repertoires. Raw OAS sequence files are not included. Derived aggregate and annotation-level outputs are provided. Source datasets and accessions are documented in the repository manifests. Version 2.1.0 adds matched sensitivity analyses of somatic hypermutation with and without the K31 codon and the updated supplementary tables supporting the revised manuscript.",
   "license": "MIT",
   "creators": [
     {

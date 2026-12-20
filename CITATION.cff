@@ -13,7 +13,7 @@ authors:
     email: "prabakaran.ponraj@gmail.com"
     affiliation: "Independent Biotechnology Consultant, Frederick, Maryland, USA"
 version: "2.1.0"
-doi: "10.5281/zenodo.23087012"
+doi: "10.5281/zenodo.25438293"
 repository-code: "https://github.com/praba-ponraj/pf4-vitt-repertoire"
 license: MIT
 keywords:
@@ -31,3 +31,5 @@ abstract: >-
   substitution in healthy human B-cell repertoires. The repository includes
   B-cell compartment, somatic hypermutation, codon, CDR-L3 sensitivity, and
   matched heavy-chain analyses. Raw OAS sequence data are not redistributed.
+
+date-released: 2026-12-20
